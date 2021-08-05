@@ -1,4 +1,4 @@
-##### This is the home of the ladder project: the foundation for all Cost projects And includes Some Library
+##### This is the home of the ladder project: the foundation for all ladder projects And includes Some Library
  - Audit Project
 - CRUD Project
 - JSON-WEB Project
