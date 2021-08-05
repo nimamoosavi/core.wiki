@@ -36,15 +36,15 @@ VERSION.message=version 1.0.2
 
 
 ~~~
-package com.nicico.cost.integration.controller;
+package app.ladderproject.integration.controller;
 
-import com.nicico.cost.crud.controller.BaseController;
-import com.nicico.cost.framework.anotations.Warnings;
-import com.nicico.cost.framework.domain.dto.BaseDTO;
-import com.nicico.cost.framework.enums.warn.Warning;
-import com.nicico.cost.integration.domain.entity.Affair;
-import com.nicico.cost.integration.domain.view.request.AffairReqVM;
-import com.nicico.cost.integration.domain.view.response.AffairResVM;
+import app.ladderproject.crud.controller.BaseController;
+import app.ladderproject.framework.anotations.Warnings;
+import app.ladderproject.framework.domain.dto.BaseDTO;
+import app.ladderproject.framework.enums.warn.Warning;
+import app.ladderproject.integration.domain.entity.Affair;
+import app.ladderproject.integration.domain.view.request.AffairReqVM;
+import app.ladderproject.integration.domain.view.response.AffairResVM;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.SwaggerDefinition;
 import io.swagger.annotations.Tag;

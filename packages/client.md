@@ -3,7 +3,7 @@ you can know more than in client library
 
 ~~~
 <dependency>
-            <groupId>com.nicico.cost</groupId>
+            <groupId>app.ladderproject</groupId>
             <artifactId>micro-client</artifactId>
             <version>0.0.1-SNAPSHOT</version>
 </dependency>

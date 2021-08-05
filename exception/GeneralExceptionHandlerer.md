@@ -50,9 +50,9 @@ that is not correct
 ## Example
 
 ~~~
-package com.nicico.cost.integration.exception;
+package app.ladderproject.integration.exception;
 
-import com.nicico.cost.framework.service.exception.GeneralExceptionHandler;
+import app.ladderproject.framework.service.exception.GeneralExceptionHandler;
 import org.springframework.web.bind.annotation.ControllerAdvice;
 
 @ControllerAdvice

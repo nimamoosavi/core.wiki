@@ -10,7 +10,7 @@
 ### Audit Maven Central
 ~~~
 <dependency>
-            <groupId>com.nicico.cost</groupId>
+            <groupId>app.ladderproject</groupId>
             <artifactId>audit</artifactId>
             <version>1.0.2-Release</version>
 </dependency>

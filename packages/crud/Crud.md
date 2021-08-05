@@ -25,12 +25,12 @@ this project create default crud and used mapstruct library for casting object t
 </properties>
 
 <dependency>
-            <groupId>com.nicico.cost</groupId>
+            <groupId>app.ladderproject</groupId>
             <artifactId>crud</artifactId>
             <version>0.0.1-SNAPSHOT</version>
         </dependency>
         <dependency>
-            <groupId>com.nicico.cost</groupId>
+            <groupId>app.ladderproject</groupId>
             <artifactId>Jdbc-client</artifactId>
             <version>0.0.1-SNAPSHOT</version>
 </dependency>

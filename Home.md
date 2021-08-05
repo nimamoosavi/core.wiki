@@ -87,7 +87,7 @@ this project used For create Swagger For your Project
 
 ~~~
 <dependency>
-            <groupId>com.nicico.cost</groupId>
+            <groupId>app.ladderproject</groupId>
             <artifactId>framework</artifactId>
             <version>1.0.1-Released</version>
 </dependency>
