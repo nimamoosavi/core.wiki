@@ -9,7 +9,6 @@
 <summary>Annotation</summary>
 
 - [log](anotations/log)
-- [warnings](anotations/warnings)
 </details>
 
 <details>
