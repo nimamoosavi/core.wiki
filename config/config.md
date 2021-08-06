@@ -1,12 +1,12 @@
-this class used for general Config and Structure of All Project
+This class is used for a general config and structure of all project.
 
 ## restTemplate
-this bean generated and Used default connectionTimeOut And ReadTimeOut and you can change it in your application properties
-by default set 5000 millisecond
+This bean is generated and used as a default connectionTimeOut And ReadTimeOut. It can be changed in your application properties as well.
+( By using : default set 5000 millisecond)
 
 ## Base Config
 
-this config sets default, but you can change it and some Properties that has not default
+Config is a default item, however, you can change it and some Properties that has not default
 you must set in application properties
 
 
