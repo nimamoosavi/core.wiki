@@ -8,8 +8,8 @@
 <details>
 <summary>Annotation</summary>
 
-- [log](annotation/log)
-- [warnings](annotation/warnings)
+- [log](log)
+- [warnings](warnings)
 </details>
 
 <details>
