@@ -1,4 +1,4 @@
-This anotation used Aop (Aspect Oriented Programing ) For Log Data In Kafka Or File Or Elastic Search and ..
+This annotation used Aop (Aspect Oriented Programing ) For Log Data In Kafka Or File Or Elastic Search and ..
 
 this CrossCutting Implement in Audit Project that You Can Add To your Project And Log Data
 
@@ -22,7 +22,7 @@ public @interface Log {
     AuditFactory.AuditType type() default AuditFactory.AuditType.ALL;
 ~~~
 
-Log anotation has one Attribute that you can set How To Log
+Log annotation has one Attribute that you can set How To Log
 - BEFORE ( before the methode Run ...)
 - AFTER_RETURNING (After the Result back ...)
 - AFTER_TROWING (If the methode throw Exception)
