@@ -9,6 +9,7 @@
 <summary>Annotation</summary>
 
 - [log](anotations/log)
+- [warnings](anotations/warnings)
 </details>
 
 <details>
@@ -46,11 +47,6 @@
 <summary>jdbc</summary>
 
 - [jdbc client](packages/jdbc)
-</details>
-<details>
-<summary>discovery</summary>
-
-- [discovery client](packages/Discovery)
 </details>
 <details>
 <summary>redis</summary>

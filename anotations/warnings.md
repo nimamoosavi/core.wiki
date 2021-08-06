@@ -9,7 +9,7 @@ warning data fill in BaseDTO Response in notifies Object
 
 ### Guide
 
-Log anotation has one Attribute that you can set return Warning
+Log annotation has one Attribute that you can set return Warning
 
 ### example
 

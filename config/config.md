@@ -2,30 +2,30 @@ this class used for general Config and Structure of All Project
 
 ## restTemplate
 this bean generated and Used default connectionTimeOut And ReadTimeOut and you can change it in your application properties
-by default set 5000 mili second
+by default set 5000 millisecond
 
 ## Base Config
 
-this config sets default but you can change it and some Properties that has not default
+this config sets default, but you can change it and some Properties that has not default
 you must set in application properties
 
 
-This properties used for connectionTime out in rest template
+These properties used for connectionTime out in rest template
 >connection.timeout=5000
 
-this properties used for connectionTime out in rest template
+These properties used for connectionTime out in rest template
 >read.timeout=5000
 
-this properties is the name of key of oauth server refresh token Key name
+These properties is the name of key of oauth server refresh token Key name
 >core.refreshToken=refreshToken
 
-this properties is the name of key of Basic authentication
+These properties is the name of key of Basic authentication
 >core.basic=Basic
 
-this properties used for format of date pattern
+These properties used for format of date pattern
 >core.datePersianPatternWithDetail=yyyy/MM/dd hh:mm
 
-this properties used for format of date pattern
+These properties used for format of date pattern
 >core.datePersianPattern=yyyy/MM/dd
 
 you must set application name and its required
