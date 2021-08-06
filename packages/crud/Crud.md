@@ -8,8 +8,7 @@ mongo client project , jdbc client project or micro client or your implementatio
 
 this project create default crud and used mapstruct library for casting object to another object
 
-![Crud](crud.jpg "Crud Diagram")
-- [BaseObject]
+![Crud](/images/crud.jpg "Crud Diagram")
  - [BaseController]
 - [GeneralService]
 - [GeneralMapper]
@@ -27,12 +26,12 @@ this project create default crud and used mapstruct library for casting object t
 <dependency>
             <groupId>app.ladderproject</groupId>
             <artifactId>crud</artifactId>
-            <version>0.0.1-SNAPSHOT</version>
+            <version>0.0.1-Released</version>
         </dependency>
         <dependency>
             <groupId>app.ladderproject</groupId>
             <artifactId>Jdbc-client</artifactId>
-            <version>0.0.1-SNAPSHOT</version>
+            <version>0.0.1-Released</version>
 </dependency>
             
 <build>
@@ -47,8 +46,8 @@ this project create default crud and used mapstruct library for casting object t
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.8.1</version> <!-- or newer version -->
                 <configuration>
-                    <source>1.8</source> <!-- depending on your project -->
-                    <target>1.8</target> <!-- depending on your project -->
+                    <source>11</source> <!-- depending on your project -->
+                    <target>11</target> <!-- depending on your project -->
                     <annotationProcessorPaths>
                         <path>
                             <groupId>org.mapstruct</groupId>
@@ -65,36 +64,6 @@ this project create default crud and used mapstruct library for casting object t
             </plugin>
         </plugins>
     </build>
-~~~
-
-### BaseObject
-is a base object that you must extend your entity for return an incrementalId
-
-~~~
-public abstract class BaseObject<I extends Serializable> implements Serializable {
-    @Transient
-    private static final long serialVersionUID = 64882529036694162L;
-
-    @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
-    private I id;
-
-}
-~~~
-
-#### Example
-~~~
-@Entity
-@Table(name = "AFFAIR")
-@Setter
-@Getter
-public class Affair extends BaseObject<Long> {
-
-    @Column(name = "NAME", unique = true, nullable = false, length = 50)
-    private String name;
-    @Column(name = "CODE", unique = true, nullable = false, length = 50)
-    private String code;
-}
 ~~~
 
 ### BaseController
@@ -130,7 +99,7 @@ public ResponseEntity<BaseDTO<Boolean>> deleteById(@Valid @RequestParam I id)
 >
 > ResponseEntity<BaseDTO < Boolean>> is the true or false result in BaseDTO pattern
 >
-> used for delete an entity from data base
+> used for delete an entity from database
 
 @GetMapping
 
@@ -146,7 +115,7 @@ public ResponseEntity<BaseDTO<R>> findByID(@Valid @RequestParam I id)
 public ResponseEntity<BaseDTO<List<R>>> findAll()
 > @return ResponseEntity<BaseDTO < List < R>>> that R the view model you must add to controller
 >
-> used for getAll data from data base , you must know that the cost of this method is high and you can used findListByPagination Or findByPagination for fetch data
+> used for getAll data from database , you must know that the cost of this method is high and you can used findListByPagination Or findByPagination for fetch data
 
 
 @GetMapping(value = "/all/pagination")
@@ -441,7 +410,7 @@ List<T> saveAll(List<T> tList)
 Optional< T > findById(I id)
 > id the incrementalId of dataBase Object
 >
-> the Optional Of Entity that save it in data base
+> the Optional Of Entity that save it in database
 >
 > used for fetch Data By IncrementalId
 
@@ -486,7 +455,6 @@ public interface AffairRepository extends JdbcRepository<Affair, Long> {
 
 
 [BaseController]: #basecontroller
-[BaseObject]: #baseobject
 [GeneralService]: #generalservice
 [GeneralMapper]: #generalmapper
 [GeneralRepository]: #generalrepository

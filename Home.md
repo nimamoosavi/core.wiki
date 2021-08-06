@@ -4,7 +4,7 @@
 - JSON-WEB Project
 - Kafka Client Project
 - Redis Client Project
-- Elastic Search Client Project
+- Elasticsearch Client Project
 - Mongo Client Project
 - JDBC Client Project
 - Microservice Client Project
@@ -12,10 +12,10 @@
 - Swagger Project
 
 # Structure
-##### All Project Used JDK 1.8 and in Spring Frame Work version 2.3.0 And other Library
+##### All Project Used JDK 11 and in Spring Frame Work version 2.3.0 And other Library
 - All Project depends On FrameWork and You Must add It to Pom File
 
-![Framework-Diagram](/images/framework-diagram.png "Framework Diagram")
+![](/images/core-diagram.png "Framework Diagram")
 
 
 # Maven Central
@@ -64,8 +64,8 @@ this project used for Produce and Consume From Kafka
 ## Redis Client Project
 this project used For connect to Redis
 
-## Elastic Search Client Project
-this project used For connect to Elastic Search and impl repository of Crud Project
+## Elasticsearch Client Project
+this project used For connect to Elasticsearch and impl repository of Crud Project
 
 ## Mongo Client Project
 this project used For connect to Mongo and impl repository of Crud Project
@@ -88,16 +88,10 @@ this project used For create Swagger For your Project
 ~~~
 <dependency>
             <groupId>app.ladderproject</groupId>
-            <artifactId>framework</artifactId>
+            <artifactId>core</artifactId>
             <version>1.0.1-Released</version>
 </dependency>
 ~~~
 
 # License
-The Framework is released version 1.0 of the Apache License.
-[![Build Status](https://travis-ci.org/MrSkip/excelorm.svg?branch=master)](https://travis-ci.org/MrSkip/excelorm)
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/009a149b5e8248968a6cee71e6b9990a)](https://www.codacy.com/app/MrSkip/excelorm?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=MrSkip/excelorm&amp;utm_campaign=Badge_Grade)
-[![Coverage Status](https://coveralls.io/repos/github/MrSkip/excelorm/badge.svg?branch=master)](https://coveralls.io/github/MrSkip/excelorm?branch=master)
-![Licence](https://img.shields.io/badge/apache.poi-4.0.0-brightgreen.svg)
-![Licence1](https://img.shields.io/badge/license-MIT-blue.svg)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.sombrainc/excelorm/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.sombrainc/excelorm)
+The Core is released version 1.0 of the Apache License.

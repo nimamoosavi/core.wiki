@@ -4,7 +4,7 @@ BaseDto is an Object Structure that All Service in All Project Return Data
 >
 > String message (the message Of response of methode)
 >
-> Status status (the status Of response of methode)
+> Status (the status Of response of methode)
 >
 > T data (the object result of method)
 >

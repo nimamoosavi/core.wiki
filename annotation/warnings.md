@@ -4,7 +4,7 @@ this CrossCutting Implement in Framework Project that You Can Add To your Projec
 
 warning data fill in BaseDTO Response in notifies Object
 
-[BaseDTO< T >](/base/BaseDto.md)
+[BaseDTO< T >](BaseDto)
 
 
 ### Guide

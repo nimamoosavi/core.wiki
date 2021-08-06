@@ -11,12 +11,12 @@ R createApplicationException(String exceptionKey);
 > exceptionKey this key that fetch from Resource properties And
 > the Object Of Exception Class that you can throw it
 
-R createApplicationException(Message message);
+R createApplicationException(Message);
 > message is the Object of message that you must impl it
 >
 > return the Object Of Exception Class that you can throw it
 
-Notification createApplicationWarning(Message message);
+Notification createApplicationWarning(Message);
 > message is the Object of message that you must impl it
 >
 > return the Object Of notification Class
@@ -26,12 +26,12 @@ List<Notification> createApplicationWarning(Message[] messages);
 >
 > return the Object Of notification Class
 
-R createApplicationException(String exceptionKey, HttpStatus httpStatus)
+R createApplicationException(String exceptionKey, HttpStatus)
 > this key that fetch from Resource properties
 >
 > httpStatus   is the status of Http Response
 
-R createApplicationException(Message message, HttpStatus httpStatus)
+R createApplicationException(Message, HttpStatus)
 > is the Object of message that you must impl it {@link Message}
 >
 > is the status of Http Response {@link org.springframework.http.HttpStatus}
