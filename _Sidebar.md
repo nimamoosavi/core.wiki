@@ -2,7 +2,7 @@
 <details>
 <summary>Config</summary>
 
-- [Config](config/config)
+- [config](config/config)
 </details>
 
 <details>
