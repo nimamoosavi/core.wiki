@@ -8,7 +8,7 @@
 <details>
 <summary>Annotation</summary>
 
-- [log](anotations/log.md)
+- [log](anotations/log)
 - [warnings](anotations/warnings)
 </details>
 
