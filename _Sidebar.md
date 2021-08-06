@@ -15,60 +15,60 @@
 <details>
 <summary>Audit</summary>
 
-- [Audit](packages/audit/Audit)
-- [AuditFactory](packages/audit/AuditFactory)
-- [AuditModel](packages/audit/AuditVM)
+- [Audit](Audit)
+- [AuditFactory](AuditFactory)
+- [AuditModel](AuditVM)
 </details>
 
 <details>
 <summary>Crud</summary>
 
-- [Crud](packages/crud/Crud)
+- [Crud](Crud)
 </details>
 
 <details>
 <summary>Json-Web</summary>
 
-- [jwt](packages/jsonweb/jwt)
-- [jwtObjectReq](packages/jsonweb/jwtObjectReq)
+- [jwt](jwt)
+- [jwtObjectReq](jwtObjectReq)
 </details>
 <details>
 <summary>kafka</summary>
 
-- [kafkaConsumer](packages/kafka/KafkaConsumer)
-- [kafkaProducer](packages/kafka/KafkaProducer)
+- [kafkaConsumer](KafkaConsumer)
+- [kafkaProducer](KafkaProducer)
 </details>
 <details>
 <summary>client</summary>
 
-- [microClient](packages/client)
+- [microClient](client)
 </details>
 <details>
 <summary>jdbc</summary>
 
-- [jdbc client](packages/jdbc)
+- [jdbc client](jdbc)
 </details>
 <details>
 <summary>redis</summary>
 
-- [redis](packages/redis)
+- [redis](redis)
 </details>
 <details>
 <summary>Object</summary>
 
-- [BaseDto](base/BaseDto)
--  [BaseResVM](base/BaseRes)
+- [BaseDto](BaseDto)
+-  [BaseResVM](BaseRes)
 </details>
 <details>
 <summary>Exception</summary>
 
-- [ApplicationException](exception/ApplicationException)
-- [GeneralExceptionHandler](exception/GeneralExceptionHandlerer)
-- [ServiceException](exception/ServiceException)
+- [ApplicationException](ApplicationException)
+- [GeneralExceptionHandler](GeneralExceptionHandlerer)
+- [ServiceException](ServiceException)
 </details>
 <details>
 <summary>response</summary>
 
-- [GeneralResponse](response/GeneralResponse)
--  [Message](response/Message)
+- [GeneralResponse](GeneralResponse)
+-  [Message](Message)
 </details>
