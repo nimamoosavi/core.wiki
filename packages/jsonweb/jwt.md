@@ -1,6 +1,6 @@
 ### this interface used for working with json web token and implemented in json web library
 
-![jwt](/images/jwt.jpeg "jwt")
+[[/images/jwt.jpeg |"jwt"]]
 
 ## methode
 BaseDTO<String> generateJwt(JwtObjReqVM jwtObjReqVM, String secretKey, SignatureAlgorithm signatureAlgorithm);

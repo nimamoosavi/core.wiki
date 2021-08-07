@@ -1,7 +1,7 @@
 #### This project is an application programming interface (API) for the programming language Java, which defines how a client may access a database. It is a Java-based data access technology used for Java database connectivity. It is part of the Java Standard Edition platform.
 and implement in jdbc client project but you can change it with your implementation
 
-![jdbc](/images/jdbc.png "jdbc Diagram")
+[[/images/jdbc.png |"jdbc Diagram"]]
 
 ### methode
 

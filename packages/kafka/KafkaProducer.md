@@ -2,7 +2,7 @@
 you must config the kafka project and add the project to your microservice and used this interface
 
 # Structure
-![kafka-Diagram](/images/kafka.png "kafka Diagram")
+[[/images/kafka.png | "kafka Diagram"]]
 
 ### methode
 

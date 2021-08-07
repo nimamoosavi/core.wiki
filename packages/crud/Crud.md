@@ -8,7 +8,7 @@ mongo client project , jdbc client project or micro client or your implementatio
 
 this project create default crud and used mapstruct library for casting object to another object
 
-![Crud](/images/crud.jpg "Crud Diagram")
+[[/images/crud.jpg |"Crud Diagram"]]
  - [BaseController]
 - [GeneralService]
 - [GeneralMapper]
