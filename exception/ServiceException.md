@@ -2,7 +2,7 @@
 
 # Structure
 
-![Service Exception](/images/QwOiI.png "Service Exception")
+[[/images/QwOiI.png |"Service Exception"]]
 
 Service Exception Used For Generate a RunTime Exception
 - code ( the exception Code )
