@@ -1,7 +1,7 @@
 this project is a small modular and expandable library that allows you to eliminate the writing of boilerplate code for CRUD operations in the development of Spring applications that work with databases and microservices. It implements a full set of base operations to Create, Read, Update and Delete your entities. Currently, it works with JPA databases in Jdbc project and MongoDB project and micro client project but you can expand it to work with other databases.
 
 ### Requirements
-The library works with Java 8+, cost framework 1.0.1+ and repository implementation such as
+The library works with Java 8+, ladder framework 1.0.1+ and repository implementation such as
 mongo client project , jdbc client project or micro client or your implementation
 
 ### Structure
