@@ -1,7 +1,9 @@
 #### This project is an application programming interface (API) for the programming language Java, which defines how a client may access a database. It is a Java-based data access technology used for Java database connectivity. It is part of the Java Standard Edition platform.
-and implement in jdbc client project but you can change it with your implementation
+and implement in jdbc client project, but you can change it with your implementation
 
 [[/images/jdbc.png |"jdbc Diagram"]]
+
+[JDBC-Client Project](https://github.com/nimamoosavi/jdbc-client)
 
 ### methode
 
@@ -55,7 +57,7 @@ T query(String sql, int queryTimeOut, Class< T > tClass)
 >
 > tClass       the class you want cast it
 >
-> return T is the Object of result from data base
+> return T is the Object of result from database
 
 
 Map<String, Object> query(String sql, MapSqlParameterSource sqlParameterSource)
@@ -87,7 +89,7 @@ int queryTimeOut(JdbcTemplate jdbcTemplate)
 T save(T t)
 >t : the Entity View Model that you must Add To Data Base
 >
-> return the Optional Of Entity that save it in data base
+> return the Optional Of Entity that save it in database
 
 T update(I id, T t)
 >id : the incrementalId of dataBase Object

@@ -65,7 +65,7 @@ BaseDTO< RedisResVM > fetchComplete(String key, Boolean expireAfterFetch)
 >
 > if expireAfterFetch set true , the methode delete key after fetch
 
-BaseDTO<Long> getExpireTime(String key, TimeUnit timeUnit)
+BaseDTO<Long> getExpireTime(String key, TimeUnit)
 >key      is the unique key in redis service
 >
 > timeUnit the type of time you want fetch expire time
